@@ -97,4 +97,10 @@ body {
 .content div img{
     width:30px;
     height: 30px;
+
+}
+@media(max-width: 500px){
+    .header{
+    padding: 0 5%;
+}
 }
